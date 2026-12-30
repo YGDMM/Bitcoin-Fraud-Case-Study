@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="1000" viewBox="0 0 1160 1000" role="img" aria-labelledby="title summary">
+<title id="title">Bitcoin · Ruta de fondos analizada</title>
+<desc id="summary">Ocho etapas de seguimiento manual. Los importes de operaciones posteriores no se pueden atribuir íntegramente a la dirección inicial.</desc>
+<rect width="1160" height="1000" fill="#ffffff"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#142f40">
+<rect width="1160" height="147" fill="#112e3c"/>
+<text x="54" y="39" font-size="16" font-weight="bold" letter-spacing="2" fill="#84dfcc">BITCOIN   /   ANÁLISIS DE TRANSACCIONES</text>
+<text x="52" y="88" font-weight="bold" font-size="39" fill="white">Ruta de fondos analizada</text>
+<text x="54" y="122" font-size="19" fill="#daebef">Los pasos indican el orden de revisión. No demuestran continuidad de titularidad ni origen ilícito.</text>
+<path d="M75 199V829" stroke="#92bfba" stroke-width="3"/>
+<g transform="translate(0 199)">
+<circle cx="75" cy="0" r="20" fill="#006c63"/>
+<text x="75" y="6" text-anchor="middle" fill="white" font-size="18" font-weight="bold">1</text>
+<text x="119" y="-6" font-weight="bold" font-size="22">Dirección de partida</text>
+<text x="1102" y="-6" font-size="20" font-weight="bold" fill="#006c63" text-anchor="end">0,30524907 BTC</text>
+<text x="119" y="24" font-size="18" fill="#385164">Tres abonos y un gasto posterior. La dirección figura en reportes de presunta extorsión.</text>
+<path d="M119 46H1102" stroke="#d7e5e6"/>
+</g>
+<g transform="translate(0 289)">
+<circle cx="75" cy="0" r="20" fill="#006c63"/>
+<text x="75" y="6" text-anchor="middle" fill="white" font-size="18" font-weight="bold">2</text>
+<text x="119" y="-6" font-weight="bold" font-size="22">Agregación descrita</text>
+<text x="1102" y="-6" font-size="20" font-weight="bold" fill="#006c63" text-anchor="end">Unos 6,9 BTC</text>
+<text x="119" y="24" font-size="18" fill="#385164">El mapa original indica 140 entradas y una salida. Falta la lista para repetir el recuento.</text>
+<path d="M119 46H1102" stroke="#d7e5e6"/>
+</g>
+<g transform="translate(0 379)">
+<circle cx="75" cy="0" r="20" fill="#006c63"/>
+<text x="75" y="6" text-anchor="middle" fill="white" font-size="18" font-weight="bold">3</text>
+<text x="119" y="-6" font-weight="bold" font-size="22">Dirección intermedia</text>
+<text x="1102" y="-6" font-size="20" font-weight="bold" fill="#006c63" text-anchor="end">Un paso de la ruta</text>
+<text x="119" y="24" font-size="18" fill="#385164">El informe describe una entrada y una salida. Se desconoce quién controla la dirección.</text>
+<path d="M119 46H1102" stroke="#d7e5e6"/>
+</g>
+<g transform="translate(0 469)">
+<circle cx="75" cy="0" r="20" fill="#006c63"/>
+<text x="75" y="6" text-anchor="middle" fill="white" font-size="18" font-weight="bold">4</text>
+<text x="119" y="-6" font-weight="bold" font-size="22">Salidas de la operación</text>
+<text x="1102" y="-6" font-size="20" font-weight="bold" fill="#006c63" text-anchor="end">Multifirma y cambio</text>
+<text x="119" y="24" font-size="18" fill="#385164">El informe interpreta una salida como cambio. La estructura no prueba intención de ocultar fondos.</text>
+<path d="M119 46H1102" stroke="#d7e5e6"/>
+</g>
+<g transform="translate(0 559)">
+<circle cx="75" cy="0" r="20" fill="#006c63"/>
+<text x="75" y="6" text-anchor="middle" fill="white" font-size="18" font-weight="bold">5</text>
+<text x="119" y="-6" font-weight="bold" font-size="22">Ruta seleccionada</text>
+<text x="1102" y="-6" font-size="20" font-weight="bold" fill="#006c63" text-anchor="end">Salidas sucesivas</text>
+<text x="119" y="24" font-size="18" fill="#385164">Se priorizaron las salidas de mayor importe. Otras ramas quedaron fuera del seguimiento.</text>
+<path d="M119 46H1102" stroke="#d7e5e6"/>
+</g>
+<g transform="translate(0 649)">
+<circle cx="75" cy="0" r="20" fill="#006c63"/>
+<text x="75" y="6" text-anchor="middle" fill="white" font-size="18" font-weight="bold">6</text>
+<text x="119" y="-6" font-weight="bold" font-size="22">Gestión de comisiones</text>
+<text x="1102" y="-6" font-size="20" font-weight="bold" fill="#006c63" text-anchor="end">RBF y CPFP</text>
+<text x="119" y="24" font-size="18" fill="#385164">El informe cita estas técnicas. Su presencia por sí sola no acredita una maniobra de ocultación.</text>
+<path d="M119 46H1102" stroke="#d7e5e6"/>
+</g>
+<g transform="translate(0 739)">
+<circle cx="75" cy="0" r="20" fill="#006c63"/>
+<text x="75" y="6" text-anchor="middle" fill="white" font-size="18" font-weight="bold">7</text>
+<text x="119" y="-6" font-weight="bold" font-size="22">Operación posterior</text>
+<text x="1102" y="-6" font-size="20" font-weight="bold" fill="#006c63" text-anchor="end">13 BTC</text>
+<text x="119" y="24" font-size="18" fill="#385164">La captura muestra una salida de este importe en una operación con varias entradas.</text>
+<path d="M119 46H1102" stroke="#d7e5e6"/>
+</g>
+<g transform="translate(0 829)">
+<circle cx="75" cy="0" r="20" fill="#006c63"/>
+<text x="75" y="6" text-anchor="middle" fill="white" font-size="18" font-weight="bold">8</text>
+<text x="119" y="-6" font-weight="bold" font-size="22">Límite del seguimiento</text>
+<text x="1102" y="-6" font-size="20" font-weight="bold" fill="#006c63" text-anchor="end">Más de 16.000 operaciones</text>
+<text x="119" y="24" font-size="18" fill="#385164">El informe describe una dirección de alta actividad. Aquí termina el seguimiento manual.</text>
+<path d="M119 46H1102" stroke="#d7e5e6"/>
+</g>
+<rect x="50" y="895" width="1060" height="83" rx="8" fill="#e6f4f1"/>
+<text x="74" y="927" font-size="19" font-weight="bold">Los importes no se suman ni representan pérdidas acreditadas.</text>
+<text x="74" y="956" font-size="17">Fuentes del informe original · Anexos 1–2 (abonos), 4 (salida posterior), 5 (comisiones) y 7 (ruta).</text>
+</g>
+</svg>
